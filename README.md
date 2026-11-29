@@ -1,10 +1,26 @@
 # RS Zombie Inventory
 
-<a href="https://reality-sucks-rp-webstore.tebex.io/package/7506318"><img src="docs/screenshots/preview-1.webp" width="900" alt="RS Zombie Inventory"></a>
+<p align="center">
+  <a href="https://reality-sucks-rp-webstore.tebex.io/package/7506318"><img src="https://raw.githubusercontent.com/RealitySucksRP/qb-inventory-Zombie-Menu-UI/main/docs/screenshots/preview-1.webp" alt="RS Zombie Inventory cover preview" width="900"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/RealitySucksRP/qb-inventory-Zombie-Menu-UI/releases/latest/download/qb-inventory-zombie.zip"><img src="https://img.shields.io/badge/DOWNLOAD-ZIP-238636?style=for-the-badge" alt="Download RS Zombie Inventory ZIP from GitHub"></a>
+  <a href="https://reality-sucks-rp-webstore.tebex.io/package/7506318"><img src="https://img.shields.io/badge/GET%20RS%20ZOMBIE%20INVENTORY-TEBEX-e86621?style=for-the-badge" alt="Get RS Zombie Inventory on Tebex"></a>
+  <a href="https://youtu.be/HrOj98U_89w"><img src="https://img.shields.io/badge/WATCH-VIDEO%20PREVIEW-a82424?style=for-the-badge" alt="Watch the RS Zombie Inventory video preview"></a>
+</p>
+
+<p align="center">
+  <a href="https://reality-sucks-rp-webstore.tebex.io/category/free-scripts"><img src="https://img.shields.io/badge/FREE-SCRIPTS-238636?style=flat-square" alt="Browse free scripts"></a>
+  <a href="https://realitysucksrp.github.io/"><img src="https://img.shields.io/badge/RS-WEBSITE-202830?style=flat-square" alt="RealitySucksRP website"></a>
+  <a href="https://reality-sucks-rp-webstore.tebex.io/"><img src="https://img.shields.io/badge/TEBEX-STORE-b55418?style=flat-square" alt="RealitySucksRP Tebex store"></a>
+  <a href="https://discord.gg/e9V3rPHySx"><img src="https://img.shields.io/badge/JOIN-DISCORD-5865F2?style=flat-square" alt="Join the RealitySucksRP Discord"></a>
+  <a href="https://www.youtube.com/@RealitySucksRP"><img src="https://img.shields.io/badge/RS-YOUTUBE-a82424?style=flat-square" alt="RealitySucksRP YouTube channel"></a>
+  <a href="https://github.com/RealitySucksRP/qb-inventory-Zombie-Menu-UI"><img src="https://img.shields.io/badge/VIEW-GITHUB-30363d?style=flat-square" alt="RS Zombie Inventory GitHub repository"></a>
+</p>
 
 Build your inventory around the apocalypse. This QBCore edition brings zombie artwork and survival presentation together with physical cash, ground loot, weapon attachments, vehicle storage and item transfers. Customize the menu to match your survivor world.
 
-[Download the original ZIP](https://github.com/RealitySucksRP/qb-inventory-Zombie-Menu-UI/releases/latest/download/qb-inventory-zombie.zip) | [Free on Tebex](https://reality-sucks-rp-webstore.tebex.io/package/7506318) | [Watch preview](https://youtu.be/HrOj98U_89w?si=DWQiC69TE38P6d6D) | [Website](https://realitysucksrp.github.io/) | [Discord](https://discord.gg/e9V3rPHySx) | [YouTube](https://www.youtube.com/@RealitySucksRP) | [All free scripts](https://reality-sucks-rp-webstore.tebex.io/category/free-scripts)
 
 **Install folder:** `qb-inventory`. Download the original ZIP to retain the package folder layout. Source, configuration, licenses and included assets are provided below.
 
