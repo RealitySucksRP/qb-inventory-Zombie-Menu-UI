@@ -1,7 +1,7 @@
 # RS Zombie Inventory
 
 <p align="center">
-  <a href="https://reality-sucks-rp-webstore.tebex.io/package/7506318"><img src="https://raw.githubusercontent.com/RealitySucksRP/qb-inventory-Zombie-Menu-UI/main/docs/screenshots/preview-1.webp" alt="RS Zombie Inventory cover preview" width="900"></a>
+  <a href="https://reality-sucks-rp-webstore.tebex.io/package/7506318"><img src="docs/images/rs-release-cover.webp" alt="RS Zombie Inventory cover preview" width="900"></a>
 </p>
 
 <p align="center">
